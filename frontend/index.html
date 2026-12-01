@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aman portfolio</title>
+
+    <!-- Google pixel-font -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" as="style">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <canvas id="clouds"></canvas>
+    <canvas id="rain"></canvas>
+
+    <header>just a human who codes in the celestial realm</header>
+
+    <div class="main-wrapper">
+        <div class="center-panel">
+            <!-- === content unchanged === -->
+            <div class="section-box">
+                <div class="avatarframe">
+                    <img src="image/image.jpg" alt="Your avatar">
+                </div>
+                <h2><span class="emoji">🌙</span> WELCOME TO unit13.in!</h2>
+                <p>Welcome to my personal portfolio. a space inspired by Neocities and the classic web, blending modern
+                    projects with a touch of nostalgic design..</p>
+                <p>I write code like others breathe — naturally, anytime, anywhere.</p>
+                <b>Some quick facts:</b>
+                <ul>
+                    <li>I'm Aman — player one 🕹️.</li>
+                    <li>Main weapon: Python 🐍.</li>
+                    <li>Special moves: Django + FastAPI.</li>
+                    <li>Bonus power: Data Science & ML ⚡.</li>
+                    <li>Currently exploring the galaxy of code 🌌.</li>
+                </ul>
+            </div>
+
+            <div class="section-box">
+                <h2><span class="emoji">🚀</span> PROJECTS</h2>
+                <p>Here are some of my cool projects and experiments:</p>
+                <ul>
+                    <li><a href="waterpre.html" target="_parent">predict Water Disease</a> - This ML model for water
+                        disease classification</li>
+                    <li><a href="about.html" target="_parent">Portfolio Website</a> - This retro-styled personal site
+                    </li>
+                    <li><a href="weather.html" target="_parent ">weather forecast</a> - This city-based weather lookup
+                        tool</li>
+                    <li><a href="iris.html" target="_parent">iris</a> - This ML model for iris flower species
+                        classification</li>
+                    <!-- <li><a href="translater.html" target="_parent">translater</a> - This multi-language translation
+                        service</li> -->
+                    
+                </ul>
+            </div>
+
+            <div class="section-box">
+                <h2><span class="emoji">📜</span> CERTIFICATES &amp; RESEARCH</h2>
+                <p>My academic achievements and research work:</p>
+                <ul>
+                    <li><a href="https://www.researchgate.net/publication/374505664_Design_of_Language_Translator_Headphone_The_Future_of_Sustainable_Communication"
+                            target="_blank">Research Paper: "language translater"</a> - 2024</li>
+                    <li><a href="certificates.html?certificate=ibm" target="_parent">IBM Certificate</a> - 2024</li>
+                    <li><a href="certificates.html?certificate=samatrix" target="_parent">Samatrix Certificate</a> - 2024
+                    </li>
+                    <li><a href="certificates.html?certificate=infosys" target="_parent">Infosys Certificate</a> - 2024</li>
+                </ul>
+            </div>
+
+            <div class="section-box blog">
+                <h2><span class="emoji">🌙</span> BLOG</h2>
+                <ul>
+                    <li><a href="#">Optimizing HTML rendering</a> — April 2024</li>
+                    <li><a href="#">Building Tetris in JavaScript</a> — August 2023</li>
+                    <li><a href="#">My First Emulator</a> — May 2019</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- UPDATED: Wrap right-panel and clock-section in right-side container -->
+        <div class="right-side">
+            <aside class="right-panel">
+                <div class="stars-title"><span class="star-emoji">⭐</span><span>STARS</span></div>
+                <ul class="stars-list">
+                    <li>⭐ <a href="#">Home</a></li>
+                    <li>⭐ <a href="/about.html">About me</a></li>
+                    <li>⭐ <a href="#">Blog</a></li>
+                    <li>⭐ <a href="#">Discord</a></li>
+                    <li>⭐ <a href="https://x.com/eva975253232971">Twitter</a></li>
+                    <li>⭐ <a href="https://github.com/aman-mishra01">GitHub</a></li>
+                    <li>⭐ <a href="#">Mood tracker 😌</a></li>
+                    <li>⭐ <a href="#">E-mail ✉️</a></li>
+                </ul>
+                <div class="alive-status">I'M <b>ALIVE.</b></div>
+            </aside>
+
+            <section class="clock-section">
+                <div class="clock-title">⏰ LOCAL TIME</div>
+                <div class="clock-content">
+                    <div id="live-clock">--:--:--</div>
+                    <div class="timezone">IST (India)</div>
+                </div>
+            </section>
+
+
+            <section class="terminal-section">
+                <div class="terminal-title">💻 TERMINAL</div>
+                <div class="terminal-output" id="terminal-output">
+                    <div class="terminal-welcome">Welcome to CyberTerminal v2.0</div>
+                    <div class="terminal-welcome">Type 'help' to see available commands...</div>
+                </div>
+                <div class="terminal-input-line">
+                    <span class="terminal-prompt">user@unit13:~$ </span>
+                    <input type="text" id="terminal-input" class="terminal-input" placeholder="Enter command..."
+                        autocomplete="off">
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- External scripts (contents unchanged, merely relocated) -->
+    <script src="js/cloud.js"></script>
+    <script defer src="js/main.js"></script>
+
+    <!-- Original external script reference retained -->
+    <script src="js/meow.js"></script>
+</body>
+
+</html>

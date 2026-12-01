@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌐 Translator | unit13.in</title>
+    <link rel="stylesheet" href="css/comman.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🌐 Translator</h1>
+        <p class="subtitle">This multi-language translation service — Breaking language barriers with code! 🚀</p>
+
+        <div class="input-section">
+            <h3>📝 Enter Text to Translate</h3>
+
+            <div class="input-group">
+                <label for="textInput">Text to Translate</label>
+                <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+            </div>
+
+            <div class="language-row">
+                <div class="input-group">
+                    <label for="sourceLanguage">From Language</label>
+                    <select id="sourceLanguage">
+                        <option value="english">English</option>
+                        <option value="spanish">Spanish</option>
+                        <option value="french">French</option>
+                        <option value="german">German</option>
+                        <option value="hindi">Hindi</option>
+                        <option value="japanese">Japanese</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="targetLanguage">To Language</label>
+                    <select id="targetLanguage">
+                        <option value="spanish">Spanish</option>
+                        <option value="english">English</option>
+                        <option value="french">French</option>
+                        <option value="german">German</option>
+                        <option value="hindi">Hindi</option>
+                        <option value="japanese">Japanese</option>
+                    </select>
+                </div>
+            </div>
+
+            <button class="translate-btn" onclick="translateText()">🔄 Translate Text</button>
+
+            <div class="examples">
+                <h4 style="margin-top: 0; color: #888;">💡 Quick Examples:</h4>
+                <div class="example-row">
+                    <div class="example-text">
+                        <span style="color: #00ff88;">English → Spanish:</span>
+                        <span style="color: #ccc;">"Hello, how are you today?"</span>
+                    </div>
+                    <button class="example-btn"
+                        onclick="fillExample('Hello, how are you today?', 'english', 'spanish')">Use</button>
+                </div>
+                <div class="example-row">
+                    <div class="example-text">
+                        <span style="color: #ff6b8a;">French → English:</span>
+                        <span style="color: #ccc;">"Bonjour, comment allez-vous?"</span>
+                    </div>
+                    <button class="example-btn"
+                        onclick="fillExample('Bonjour, comment allez-vous?', 'french', 'english')">Use</button>
+                </div>
+                <div class="example-row">
+                    <div class="example-text">
+                        <span style="color: #9d4edd;">English → Japanese:</span>
+                        <span style="color: #ccc;">"Good morning! Have a great day!"</span>
+                    </div>
+                    <button class="example-btn"
+                        onclick="fillExample('Good morning! Have a great day!', 'english', 'japanese')">Use</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="output-section">
+            <h3>🤖 Translation Result</h3>
+            <div id="jsonOutput" class="json-output">
+                // Translation will appear here in JSON format
+
+                {
+                "message": "Enter text above and select languages to translate!",
+                "status": "waiting_for_input",
+                "supported_languages": ["english", "spanish", "french", "german", "hindi", "japanese"],
+                }
+            </div>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">← Back to Portfolio</a>
+        </div>
+    </div>
+    <script src="js/api-utils.js" defer></script>
+    <script src="js/trans.js" defer>    </script>
+</body>
+
+</html>

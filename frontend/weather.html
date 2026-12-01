@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌦️ Weather Forecast | unit13.in</title>
+    <link rel="stylesheet" href="css/weather.css">
+    <link rel="stylesheet" href="css/comman.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🌦️ Weather Forecast</h1>
+        <p class="subtitle">This city-based weather lookup tool — Powered by my FastAPI magic! 🚀</p>
+
+        <div class="input-section">
+            <h3>🔍 Enter City Name</h3>
+            <div class="input-group">
+                <input type="text" id="cityInput" placeholder="Type city name here... (e.g., London, Tokyo, Mumbai)" />
+                <button onclick="getWeather()">Get Weather 🌡️</button>
+            </div>
+            <p style="color: #888; font-size: 14px;">
+                💡 Pro tip: My FastAPI backend is ready to serve some fresh weather data!
+            </p>
+        </div>
+
+        <div class="output-section">
+            <h3>📊 JSON Response</h3>
+            <div id="jsonOutput" class="json-output">
+                // Weather data will appear here in beautiful JSON format
+                // Straight from my FastAPI endpoint! ✨
+
+                {
+                "message": "Enter a city name above and hit that button!",
+                "status": "waiting_for_input",
+
+                }
+            </div>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">← Back to Portfolio</a>
+        </div>
+    </div>
+    <script src="js/api-utils.js" defer></script>
+    <script src="js/weather.js" defer>    </script>
+</body>
+
+</html>

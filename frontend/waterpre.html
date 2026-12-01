@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💧 Water Disease Classification | unit13.in</title>
+    <link rel="stylesheet" href="css/comman.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>💧 Water Disease Classification</h1>
+        <p class="subtitle">
+            This Random Forest model predicts the likely water-related disease class — Diarrheal, Cholera, or Typhoid.
+            🤖
+        </p>
+
+        <div class="input-section">
+            <h3>🧪 Enter Water and Population Details</h3>
+            <div class="input-grid">
+
+                <div class="input-group">
+                    <label for="waterSourceType">Water Source Type</label>
+                    <select id="waterSourceType">
+                        <option value="">Select source</option>
+                        <option value="0">Lake</option>
+                        <option value="1">Pond</option>
+                        <option value="2">Reservoir</option>
+                        <option value="3">River</option>
+                        <option value="4">Spring</option>
+                        <option value="5">Well</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="nitrateLevel">Nitrate Level (mg/L)</label>
+                    <input type="number" id="nitrateLevel" step="0.01" placeholder="e.g., 15.74">
+                </div>
+
+                <div class="input-group">
+                    <label for="waterTreatmentMethod">Water Treatment Method</label>
+                    <select id="waterTreatmentMethod">
+                        <option value="">Select method</option>
+                        <option value="0">Boiling</option>
+                        <option value="1">Chemical</option>
+                        <option value="2">Filtration</option>
+                        <option value="3">None</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="urbanizationRate">Urbanization Rate (%)</label>
+                    <input type="number" id="urbanizationRate" step="0.01" placeholder="e.g., 73.37">
+                </div>
+
+                <div class="input-group">
+                    <label for="sanitationCoverage">Sanitation Coverage (% of Population)</label>
+                    <input type="number" id="sanitationCoverage" step="0.01" placeholder="e.g., 69.23">
+                </div>
+
+                <div class="input-group">
+                    <label for="rainfall">Rainfall (mm per year)</label>
+                    <input type="number" id="rainfall" step="0.01" placeholder="e.g., 1572">
+                </div>
+
+                <div class="input-group">
+                    <label for="temperature">Temperature (°C)</label>
+                    <input type="number" id="temperature" step="0.01" placeholder="e.g., 21.73">
+                </div>
+
+                <div class="input-group">
+                    <label for="populationDensity">Population Density (people per km²)</label>
+                    <input type="number" id="populationDensity" step="0.01" placeholder="e.g., 234">
+                </div>
+            </div>
+
+            <button class="predict-btn" onclick="predictWaterDisease()">🧠 Predict Disease Class</button>
+
+            <div class="examples">
+                <h4 style="margin-top: 0; color: #888;">📝 Quick Example:</h4>
+                <div class="example-row">
+                    <span style="color: #00ff88;">Sample Input:</span>
+                    <span style="color: #888;">Well, 15.74, Chemical, 73.37, 29.12, 1572, 16.93, 234</span>
+                    <button class="example-btn"
+                        onclick="fillWaterExample(5, 15.74, 1, 73.37, 29.12, 1572, 16.93, 234)">Use</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="output-section">
+            <h3>🤖 Random Forest Prediction</h3>
+            <div id="jsonOutput" class="json-output">
+                {
+                "message": "Enter water data above and run the Random Forest model!",
+                "status": "waiting_for_input"
+                }
+            </div>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">← Back to Portfolio</a>
+        </div>
+    </div>
+
+    <script src="js/api-utils.js" defer></script>
+    <script src="js/water.js" defer></script>
+</body>
+
+</html>

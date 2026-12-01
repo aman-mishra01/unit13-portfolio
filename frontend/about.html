@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About — YOURNAME.dev</title>
+
+    <!-- fonts + shared CSS -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" as="style">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- extra stylesheet only this page needs -->
+    <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+    <!-- 
+🎵 Background music: The Wind and the Star Traveler © HoYoverse (Genshin Impact).
+Used here for non-commercial, fan portfolio purposes only. 
+All rights to the original composition belong to HoYoverse. 
+-->
+    <!-- sky effects (unchanged) -->
+    <canvas id="clouds"></canvas>
+    <canvas id="rain"></canvas>
+    <div class="starfield"><canvas id="stars"></canvas></div>
+
+
+    <!-- back link -->
+    <header>About&nbsp;me&nbsp;</header>
+
+    <nav class="back-btn"><a href="index.html">&lt; back</a></nav>
+
+
+    <!-- ───── NEW CONTENT STARTS HERE ───── -->
+    <div class="main-wrapper">
+
+        <div class="center-panel">
+
+            <!-- WHO AM I -->
+            <div class="section-box">
+
+                <h2><span class="emoji">😎</span> WHO AM I</h2>
+                <p>Hello! I’m <b>Aman</b>, just a human who writes Python so much
+                    that even my dreams have indentation errors.</p>
+
+                <ul>
+                    <li>📍 Respawning in India</li>
+                    <li>🐍 Fluent in Python (my spirit animal)</li>
+                    <li>⚡ Summons Django &amp; FastAPI to build backends</li>
+                    <li>🤖 Plays with data until it tells me its secrets</li>
+                    <li>📊 Can bend Pandas, NumPy, and TensorFlow to my will</li>
+                    <li>🚀 Deploys ML models like sending rockets into orbit (sometimes they crash 😅)</li>
+                </ul>
+            </div>
+
+            <!-- TIMELINE -->
+            <div class="section-box">
+                <h2><span class="emoji">🗓️</span> TIMELINE</h2>
+                <ol>
+                    <li>2021 — Wrote first Python "Hello World".</li>
+                    <li>2023 — Built language translator in Python (NLP/ML).</li>
+                    <li>2024 — Cloned YouTube using PHP + MySQL.</li>
+                    <li>2025 — Master's backend dev: FastAPI + MongoDB APIs.</li>
+                    <li>2026 — Portfolio API with GridFS certificates live.</li>
+                </ol>
+            </div>
+
+
+            <!-- TOOLBOX -->
+            <div class="section-box">
+                <h2><span class="emoji">🛠️</span> TOOLBOX</h2>
+                <p>Fullstack + Backend + Data Science daily toolkit:</p>
+                <ul>
+                    <li>VS Code • Vim • MongoDB Compass</li>
+                    <li>FastAPI • Python • Django</li>
+                    <li>Docker • PostgreSQL • Linux</li>
+                    <li>Gridfs • Pydantic • Pandas</li>
+                    <li>Game-jam: Aseprite • Tiled • Love2D</li>
+                </ul>
+            </div>
+
+
+            <!-- FUN FACTS -->
+            <div class="section-box blog">
+                <h2><span class="emoji">✨</span> FUN FACTS</h2>
+                <ul>
+                    <li>Types 100+ WPM during FastAPI debugging marathons.</li>
+                    <li>Ubuntu i3wm rice master — terminal warrior.</li>
+                    <li>Plays retro games on RetroArch after MongoDB deployments.</li>
+                </ul>
+            </div>
+
+
+        </div>
+    </div>
+    <audio id="bgSong" preload="auto" src="sound/01 - Genshin Impact Main Theme.mp3"></audio>
+
+    <!-- reuse clouds & rain loops -->
+    <script defer src="js/cloud.js"></script>
+    <script defer src="js/about.js"></script>
+
+</body>
+
+</html>

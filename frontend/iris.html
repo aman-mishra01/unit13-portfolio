@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Iris Classification | unit13.in</title>
+    <link rel="stylesheet" href="css/iris.css" .>
+    <link rel="stylesheet" href="css/comman.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🌸 Iris Classification</h1>
+        <p class="subtitle">This ML model for iris flower species classification — Setosa, Versicolor, or Virginica? 🤖
+        </p>
+
+        <div class="input-section">
+            <h3>🔬 Enter Iris Measurements</h3>
+            <div class="input-grid">
+                <div class="input-group">
+                    <label for="sepalLength">Sepal Length (cm)</label>
+                    <input type="number" id="sepalLength" step="0.01" placeholder="e.g., 5.1">
+                </div>
+                <div class="input-group">
+                    <label for="sepalWidth">Sepal Width (cm)</label>
+                    <input type="number" id="sepalWidth" step="0.01" placeholder="e.g., 3.5">
+                </div>
+                <div class="input-group">
+                    <label for="petalLength">Petal Length (cm)</label>
+                    <input type="number" id="petalLength" step="0.01" placeholder="e.g., 1.4">
+                </div>
+                <div class="input-group">
+                    <label for="petalWidth">Petal Width (cm)</label>
+                    <input type="number" id="petalWidth" step="0.01" placeholder="e.g., 0.2">
+                </div>
+            </div>
+
+            <button class="predict-btn" onclick="classifyIris()">🧠 Predict Iris Species</button>
+
+            <div class="examples">
+                <h4 style="margin-top: 0; color: #888;">📝 Quick Examples:</h4>
+                <div class="example-row">
+                    <span style="color: #00ff88;">Setosa Example:</span>
+                    <span style="color: #888;">5.1, 3.5, 1.4, 0.2</span>
+                    <button class="example-btn" onclick="fillExample(5.1, 3.5, 1.4, 0.2)">Use</button>
+                </div>
+                <div class="example-row">
+                    <span style="color: #ff6b8a;">Versicolor Example:</span>
+                    <span style="color: #888;">7.0, 3.2, 4.7, 1.4</span>
+                    <button class="example-btn" onclick="fillExample(7.0, 3.2, 4.7, 1.4)">Use</button>
+                </div>
+                <div class="example-row">
+                    <span style="color: #9d4edd;">Virginica Example:</span>
+                    <span style="color: #888;">6.3, 3.3, 6.0, 2.5</span>
+                    <button class="example-btn" onclick="fillExample(6.3, 3.3, 6.0, 2.5)">Use</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="output-section">
+            <h3>🤖 ML Model Prediction</h3>
+            <div id="jsonOutput" class="json-output">
+                // AI prediction will appear here in JSON format
+                // My trained model is ready to classify! ✨
+
+                {
+                "message": "Enter iris measurements above and let the ML magic begin!",
+                "status": "waiting_for_input",
+
+                }
+            </div>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html">← Back to Portfolio</a>
+        </div>
+    </div>
+    <script src="js/api-utils.js" defer></script>
+    <script src="js/iris.js" defer>    </script>
+</body>
+
+</html>

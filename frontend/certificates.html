@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📜 Certificate Viewer | unit13.in</title>
+    <!-- Google pixel-font -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" as="style">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cert-card.css">
+</head>
+
+<body>
+    <canvas id="clouds"></canvas>
+    <canvas id="rain"></canvas>
+    <div class="main-wrapper">
+        <div class="center-panel" style="max-width: 1200px; width: 95%; margin: 50px auto;">
+            <div class="section-box">
+                <h2><span class="emoji">📜</span> CERTIFICATE VIEWER</h2>
+                <p>Validating academic achievements and research accomplishments.</p>
+
+                <div id="statusContainer">
+                    <div
+                        style="text-align: center; color: #3bff00; font-family: 'Press Start 2P', monospace; font-size: 0.8rem; margin: 40px 0;">
+                        ⏳ LOADING_LOCAL_CERTIFICATES...
+                    </div>
+                </div>
+
+                <div id="certificateViewer" style="display: none; width: 100%;">
+                    <!-- Local certificate files will be listed here -->
+                </div>
+
+                <div class="back-link"
+                    style="text-align: center; margin-top: 30px; font-family: 'Press Start 2P', monospace; font-size: 0.7rem;">
+                    <a href="index.html" style="color: #45adff; text-decoration: none;">&lt;-- RETURN_TO_PORTFOLIO</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/cloud.js"></script>
+    <script src="js/certificates.js" defer></script>
+</body>
+
+</html>
