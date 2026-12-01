@@ -1,6 +1,8 @@
 // api-utils.js - Shared utilities for all tool pages
 class PortfolioAPI {
-    constructor(baseURL = 'http://3.25.76.235') {
+    // API server address: set window.API_BASE_URL before this script loads,
+    // otherwise the local development server is used.
+    constructor(baseURL = window.API_BASE_URL || 'http://127.0.0.1:8000') {
         this.baseURL = baseURL;
     }
 
