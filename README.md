@@ -42,7 +42,7 @@ cp .env.example .env        # then set WEATHER_API_KEY to your OpenWeatherMap ke
 uvicorn main:app --reload   # API docs at http://127.0.0.1:8000/docs
 ```
 
-Open the HTML files in `frontend/` in a browser. To use your local API, change the `baseURL` in `frontend/js/api-utils.js` to `http://127.0.0.1:8000`.
+Open the HTML files in `frontend/` in a browser. By default they call the local API at `http://127.0.0.1:8000`. To use a deployed API instead, set `window.API_BASE_URL = "https://your-api-host"` in a script that loads before `js/api-utils.js`.
 
 ## Notes
 
