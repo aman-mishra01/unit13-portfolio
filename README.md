@@ -26,7 +26,7 @@ backend/
   project/iris.py      /iris: iris classifier
   project/random.py    /water: Random Forest water-disease classifier
   project/database.py  MongoDB certificate endpoints (currently disabled)
-  model/               trained scikit-learn models (.pkl)
+  model/               trained scikit-learn models (iris.pkl, random_forest.zip)
 frontend/
   index.html, iris.html, waterpre.html, weather.html, certificates.html, about.html
   css/, js/, image/, certificate/
@@ -36,6 +36,7 @@ frontend/
 
 ```bash
 cd backend
+unzip model/random_forest.zip -d model/   # the water model is stored zipped (GitHub upload size)
 pip install -r requirements.txt
 cp .env.example .env        # then set WEATHER_API_KEY to your OpenWeatherMap key
 uvicorn main:app --reload   # API docs at http://127.0.0.1:8000/docs
